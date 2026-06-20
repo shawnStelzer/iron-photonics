@@ -1,0 +1,13 @@
+[package]
+name = "iron-matmul"
+version = "0.1.0"
+edition = "2021"
+
+# Sovereign optical matrix-multiply — pure Rust std only.
+# A diffractive optical stack IS a matrix-vector multiply (the atomic op of AI compute), performed
+# at the speed of light. `cargo test` is the oracle: verify the optics == an exact matmul, that it
+# is unitary, and that it can be DESIGNED toward a chosen target linear map.
+[dependencies]
+
+[profile.release]
+opt-level = 3

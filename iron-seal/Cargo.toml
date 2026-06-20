@@ -1,0 +1,11 @@
+[package]
+name = "iron-seal"
+version = "0.1.0"
+edition = "2021"
+
+# Sovereign, zero-dependency optical security seal — pure Rust std only.
+# `cargo test` is the oracle (the wave-optics sim verifies the seal's security).
+[dependencies]
+
+[profile.release]
+opt-level = 3

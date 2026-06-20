@@ -1,0 +1,14 @@
+[package]
+name = "iron-photonic-attention"
+version = "0.1.0"
+edition = "2021"
+
+# Sovereign optical co-processor for the transformer — pure Rust std only.
+# Attention's matmuls (QKV / QKᵀ / AV) run on the optical matrix-multiply substrate (arbitrary
+# weights via SVD → optical unitaries + a diagonal); softmax stays electronic. `cargo test` = oracle:
+# verify the SVD-based arbitrary optical GEMM is exact, and measure how photonic attention degrades
+# with optical precision (the real cost) vs an electronic float reference.
+[dependencies]
+
+[profile.release]
+opt-level = 3

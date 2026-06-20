@@ -1,0 +1,18 @@
+[package]
+name = "iron-photonics"
+version = "0.1.0"
+edition = "2021"
+description = "Sovereign diffractive-optics design toolkit — verified wave core + interleaved diffractive decoder + fabricable (quantized) mask output + a design CLI. Pure Rust, zero deps."
+
+[dependencies]
+
+[lib]
+name = "iron_photonics"
+path = "src/lib.rs"
+
+[[bin]]
+name = "iron-photonics"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3

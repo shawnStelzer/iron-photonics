@@ -1,0 +1,25 @@
+[package]
+name = "iron-optics"
+version = "0.1.0"
+edition = "2021"
+description = "Sovereign differentiable wave-optics simulator — diffractive optical networks (D2NN), snapshot multi-plane projection. Reproduce-then-invent the diffractive decoder (Ozcan/UCLA, Light:Sci&Appl 2026)."
+
+[lib]
+name = "iron_optics"
+path = "src/lib.rs"
+
+[[bin]]
+name = "iron-optics"
+path = "src/main.rs"
+
+# GPU path is OPT-IN. Default build/tests are pure-std and unchanged; enabling
+# `--features gpu` pulls in iron-cuda (hand-PTX angular-spectrum propagate on
+# sm_121). The CPU `Field::propagate` in lib.rs is the oracle and stays default.
+[dependencies]
+iron-cuda = { path = "../iron-cuda", optional = true }
+
+[features]
+gpu = ["dep:iron-cuda"]
+
+[profile.release]
+opt-level = 3

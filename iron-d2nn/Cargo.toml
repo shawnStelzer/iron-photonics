@@ -1,0 +1,12 @@
+[package]
+name = "iron-d2nn"
+version = "0.1.0"
+edition = "2021"
+
+# Sovereign all-optical diffractive neural network — pure Rust std only.
+# Inference is pure light propagation through passive phase masks: the empire computing IN LIGHT.
+# `cargo test` is the oracle (held-out classification accuracy verifies the optical network works).
+[dependencies]
+
+[profile.release]
+opt-level = 3

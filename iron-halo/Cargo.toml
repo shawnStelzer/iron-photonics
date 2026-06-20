@@ -1,0 +1,12 @@
+[package]
+name = "iron-halo"
+version = "0.1.0"
+edition = "2021"
+
+# Sovereign multi-focal diffractive AR combiner — pure Rust std only.
+# The Halo glasses' answer to vergence-accommodation conflict: place AR content at multiple REAL
+# focal depths from one passive element, so the eye accommodates naturally. `cargo test` = oracle.
+[dependencies]
+
+[profile.release]
+opt-level = 3
